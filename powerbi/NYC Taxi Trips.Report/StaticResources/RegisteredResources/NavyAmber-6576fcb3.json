@@ -1,5 +1,5 @@
 {
-  "name": "NavyAmber-bed47ca2.json",
+  "name": "NavyAmber-6576fcb3.json",
   "dataColors": [
     "#1C3A6B",
     "#F5A623",
@@ -11,7 +11,7 @@
     "#D9E1EE"
   ],
   "foreground": "#1E2A3D",
-  "foregroundNeutralSecondary": "#6B778C",
+  "foregroundNeutralSecondary": "#5B6577",
   "foregroundNeutralTertiary": "#A7B4C8",
   "background": "#FFFFFF",
   "backgroundLight": "#F5F7FB",
@@ -36,7 +36,7 @@
     "label": {
       "fontSize": 11,
       "fontFace": "Segoe UI",
-      "color": "#6B778C"
+      "color": "#5B6577"
     }
   },
   "visualStyles": {
@@ -106,7 +106,7 @@
             "fontSize": 11,
             "fontColor": {
               "solid": {
-                "color": "#6B778C"
+                "color": "#5B6577"
               }
             }
           }
@@ -134,7 +134,7 @@
           {
             "fontColor": {
               "solid": {
-                "color": "#6B778C"
+                "color": "#5B6577"
               }
             },
             "backColor": {
@@ -200,7 +200,7 @@
           {
             "fontColor": {
               "solid": {
-                "color": "#6B778C"
+                "color": "#5B6577"
               }
             },
             "backColor": {

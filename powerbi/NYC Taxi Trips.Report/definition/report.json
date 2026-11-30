@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "NavyAmber-bed47ca2.json",
+      "name": "NavyAmber-6576fcb3.json",
       "reportVersionAtImport": {
         "visual": "2.11.0",
         "report": "3.4.0",
@@ -37,8 +37,8 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "NavyAmber-bed47ca2.json",
-          "path": "NavyAmber-bed47ca2.json",
+          "name": "NavyAmber-6576fcb3.json",
+          "path": "NavyAmber-6576fcb3.json",
           "type": "CustomTheme"
         }
       ]
