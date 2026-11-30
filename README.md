@@ -4,7 +4,7 @@ A 100,000-trip sample of New York City's official yellow taxi records for Januar
 
 The repository is still called `Uber_Data_Analytics` from its 2023 version, but the data has always been NYC yellow taxi trips, not Uber.
 
-![Power BI report: January 2016 at a glance](images/05-powerbi-report.png)
+![Power BI report: overview page](images/05-report-overview.png)
 
 ## Key findings
 
@@ -53,8 +53,13 @@ The notebook checks that every foreign key resolves and that all 100,000 trips a
 
 - **Role-playing dimension.** Pickup location is the active relationship. Drop-off location is inactive and used through `USERELATIONSHIP`, so the borough table shows pickups and drop-offs side by side.
 - **Measures that respect filters.** Airport trips filter the two location key columns with `KEEPFILTERS`, so they combine with any slicer instead of replacing it. Card tip % is limited to card payments. Average speed is total miles over total hours, so long trips count for their duration.
-- **One page, one design.** KPI cards, trips per day with the blizzard highlighted, demand against speed by hour, the top zones by revenue and a borough table.
+- **Four pages, one navigation.** A navy sidebar holds a page navigator for Overview, When, Where and Money. The three slicers (day of week, part of day, payment type) are synced across pages.
+- **Design.** Navy and amber only, rounded white cards with soft shadows, and the first KPI on each page filled navy. Amber always marks the point of the chart: the blizzard day, the weekend, the airports, the JFK flat fare.
 - **Data straight from this repository.** A `DataRoot` parameter points at `star/` on GitHub, so the report refreshes with no gateway. To work offline, run `python -m http.server 8765 --directory star` and set `DataRoot` to `http://localhost:8765/`.
+
+| When | Where | Money |
+|---|---|---|
+| ![When page](images/06-report-when.png) | ![Where page](images/07-report-where.png) | ![Money page](images/08-report-money.png) |
 
 Every push runs two checks in GitHub Actions: unit tests on the star-schema CSVs (keys, grain, totals) and Microsoft's Best Practice Analyzer rules on the semantic model.
 

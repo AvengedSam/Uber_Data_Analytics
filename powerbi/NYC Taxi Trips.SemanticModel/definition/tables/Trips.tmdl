@@ -6,9 +6,24 @@ table Trips
 		formatString: #,0
 		displayFolder: Volume
 
-	/// Average trips per calendar day in the filter.
-	measure 'Trips per Day' = DIVIDE ( [Trips], DISTINCTCOUNT ( Trips[date_key] ) )
+	/// Average trips per calendar day in the filter. Divides by days in the Date table, so a weekday that occurs five times in the month counts five times.
+	measure 'Trips per Day' = DIVIDE ( [Trips], COUNTROWS ( 'Date' ) )
 		formatString: #,0
+		displayFolder: Volume
+
+	/// Trips per day on Monday to Friday only.
+	measure 'Weekday Trips per Day' = CALCULATE ( [Trips per Day], KEEPFILTERS ( 'Date'[Is Weekend] = FALSE () ) )
+		formatString: #,0
+		displayFolder: Volume
+
+	/// Trips per day on Saturdays and Sundays only.
+	measure 'Weekend Trips per Day' = CALCULATE ( [Trips per Day], KEEPFILTERS ( 'Date'[Is Weekend] = TRUE () ) )
+		formatString: #,0
+		displayFolder: Volume
+
+	/// Trips as a share of all locations in the current selection: the slicers still apply, the location filter does not.
+	measure 'Share of Trips' = DIVIDE ( [Trips], CALCULATE ( [Trips], REMOVEFILTERS ( Location ) ) )
+		formatString: #,0.0%;-#,0.0%;#,0.0%
 		displayFolder: Volume
 
 	/// Trips counted by where they ended, through the inactive drop-off relationship to Location.
