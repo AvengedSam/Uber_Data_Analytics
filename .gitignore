@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+# Rebuilt by the notebook from star/*.csv
+nyc_taxi.db
+# Power BI Desktop per-user files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+# The full TLC month the sample is drawn from (about 150 MB); scripts/make_sample.py says where to get it
+*.parquet

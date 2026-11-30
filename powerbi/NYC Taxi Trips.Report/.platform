@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.1.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "NYC Taxi Trips"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e2c7e250-6bc4-42ff-b66c-82e700bc2ecd"
+  }
+}
